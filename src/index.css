@@ -1,0 +1,8 @@
+body {
+  background-color: var(--bg-1);
+  color: var(--text);
+  min-height: 100vh;
+  margin: 0;
+  font-family: 'Neucha', cursive;
+  transition: background-color 0.3s ease;
+}

@@ -1,0 +1,42 @@
+.todos, .todos-remove {
+  display: flex;
+  width:40.5%;
+  flex-direction: column;
+  padding: 15px;
+  margin-top: 10px;
+  border-radius: 5px;
+  background-color: rgb(50, 195, 295);
+}
+
+.container {
+  display: flex;
+  justify-content: space-evenly;
+  width: 95%;
+  margin-top: 10px;
+  align-items: flex-start;
+}
+
+.todos__heading {
+  font-size: 30px;
+  color: white;
+}
+
+@media (max-width: 700px) {
+  .container{
+    width: 95%;
+    flex-direction: column;
+  }
+}
+
+.todos-remove {
+  background-color: rgb(255, 100, 100);
+}
+
+
+.dragactive {
+  background-color: rgb(100, 255, 100);
+}
+
+.dragcomplete {
+  background-color: rgb(255, 255, 100);
+}
